@@ -2,7 +2,7 @@ Công ty Vân Hải là một trong những công ty cho thuê xe hàng đầu h
 
 Dưới đay là một số thông tin cơ bản để bạn tham khảo và lựa chọn.
 
-Qúy khách đến với dịch vụ cho ![](https://i.imgur.com/XWx6Sfl.gif) _**[https://sembrand.webflow.io/posts/dich-vu-cho-thue-xe-4-cho-co-lai-gia-re-uy-tin-nhat-tai-ha-noi](Thuê xe 4 chỗ có lái)**_ giá rẻ của chúng tôi, đảm bảo sự an toàn cho quý khách tuyệt đối trên những chuyến đường xa với động ngũ lái xe chuyên nghiệp nhất . Khi quý khách thuê xe tại công ty chúng tôi, quý khách được thuê với mức giá rẻ nhất thị trường Hà Nội hiện nay.
+Qúy khách đến với dịch vụ cho ![](https://i.imgur.com/XWx6Sfl.gif) _**[Thuê xe 4 chỗ có lái](https://sembrand.webflow.io/posts/dich-vu-cho-thue-xe-4-cho-co-lai-gia-re-uy-tin-nhat-tai-ha-noi)**_ giá rẻ của chúng tôi, đảm bảo sự an toàn cho quý khách tuyệt đối trên những chuyến đường xa với động ngũ lái xe chuyên nghiệp nhất . Khi quý khách thuê xe tại công ty chúng tôi, quý khách được thuê với mức giá rẻ nhất thị trường Hà Nội hiện nay.
 
 Để đáp ứng nhu cầu đi lại của các khách du lịch, công ty Vân Hải xin giới thiệu đến quý khách hàng dịch vụ cho thuê xe du lịch hè giá rẻ nhất thị trường. Vân Hải chuyên cung cấp các dịch vụ  cho thuê xe du lịch  với đầy đủ các loại xe từ: 4 chỗ, 7 chỗ, 16 chỗ, 29 chỗ, 35 chỗ, 45 chỗ…các xe đời mới như Innova, Everest, Huyndai Univer….
 
